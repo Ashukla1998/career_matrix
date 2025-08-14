@@ -362,6 +362,7 @@ Include:
 7. A Day in the Life
 Add **weightage in %** for each section (sum = 100%), and explain calculation.
 Format clearly with headings & bullet points.
+after bullet point write an description where write what is mean of bullet point , why is neccessary and how to achieve it.
 """
     try:
         response = client.chat.completions.create(
@@ -422,6 +423,7 @@ The matrix should include:
 7. A Day in the Life
 Add **weightage in %** for each section (sum = 100%), and explain calculation.
 Format clearly with headings & bullet points.
+after bullet point write an description where write what is mean of bullet point , why is neccessary and how to achieve it.
 """
         try:
             with st.spinner("Generating default matrix..."):
